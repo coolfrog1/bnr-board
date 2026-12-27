@@ -1,5 +1,5 @@
 {
- "updated": 1798394383363,
+ "updated": 1798394389512,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -47,6 +47,12 @@
      "color": ""
     }
    ]
+  },
+  {
+   "id": "nmxiqiu2v",
+   "title": "Enemies & elites",
+   "color": "grey",
+   "tasks": []
   },
   {
    "id": "nmxiqiu2z",
