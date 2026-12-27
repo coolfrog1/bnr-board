@@ -1,0 +1,116 @@
+{
+ "updated": 1798394228798,
+ "notes": [
+  {
+   "id": "nmxiqiu2z",
+   "title": "Art & audio",
+   "color": "purple",
+   "tasks": [
+    {
+     "text": "Player sprite",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Area select map art",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "D1 fully skinned (all D1 enemies have art)",
+     "status": "doing",
+     "color": ""
+    },
+    {
+     "text": "Magelien turret shatter sounds (crack + burst)",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Magelien last stand sound",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Cardlien sounds: card flick, stick, recall warn, glow chime",
+     "status": "doing",
+     "color": ""
+    }
+   ]
+  },
+  {
+   "id": "nmxiqiu2x",
+   "title": "Cards & content",
+   "color": "blue",
+   "tasks": [
+    {
+     "text": "Design 3 more draft cards",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "nuc bomb item vfx",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "rework Runelien",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "Add vsynch toggle option",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "a win screen page that you can open that shows every single stat, items,cards",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "make it so you click on the card/upgrade insted of on the buy button",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "reactive UI that pops when you hover on it",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "add a smart part filterr if a certien amount like X attachments have been show but that Y attachement havent increese its chance of showiung",
+     "status": "todo",
+     "color": ""
+    }
+   ]
+  },
+  {
+   "id": "nmy5v98s2991ss",
+   "title": "concepts",
+   "color": "orange",
+   "tasks": [
+    {
+     "text": "a barrel shoots a few bullets with less range in a spread (close range shotgun concept",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Thruster handle/barrel that pushes you back when shooting so it's used as a movement mechanic",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Laser attachment shows where your bullet will hit with a laser that's always on",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Some kind of part that changes bullet speed",
+     "status": "todo",
+     "color": ""
+    }
+   ]
+  }
+ ]
+}
