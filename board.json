@@ -1,6 +1,53 @@
 {
- "updated": 1798394228798,
+ "updated": 1798394383363,
  "notes": [
+  {
+   "id": "nmxiqiu2u",
+   "title": "Bugs",
+   "color": "green",
+   "tasks": [
+    {
+     "text": "adress freezer core working on bosses and what we should do with it. fix idea: freeze base enemies like now on bosses a X% movement and firerate slow",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "fix music player starting instantly, and on card and on when boss wave end",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "make music stop when on pause/settings",
+     "status": "doing",
+     "color": ""
+    },
+    {
+     "text": "fire reroll can let you buy multiple parts",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "music shouldent start track after track there should be a resaoble pause between tracks like about a min or t wo",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "fix some parts names clipping the card UI",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "fire rounds waste ricochet bounces",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "fix bullet trail error on copied Freezer bullets",
+     "status": "todo",
+     "color": ""
+    }
+   ]
+  },
   {
    "id": "nmxiqiu2z",
    "title": "Art & audio",
