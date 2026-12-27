@@ -1,5 +1,5 @@
 {
- "updated": 1798394389512,
+ "updated": 1798394393714,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -160,6 +160,53 @@
     },
     {
      "text": "Some kind of part that changes bullet speed",
+     "status": "todo",
+     "color": ""
+    }
+   ]
+  },
+  {
+   "id": "nmy4p97n8xep8m",
+   "title": "Balance",
+   "color": "blue",
+   "tasks": [
+    {
+     "text": "Nerf tryhard",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "nerf charge",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "nerf zapper",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "bullsye,rot coil, cold scope, turtule handle, permafrost needs change/buff",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "The top builds seem to be too strong",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "nerf tryhard card",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "bouncy barrel needs a richochet chance",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "inferno barrel and spread lose to effienct barrel on fire builds",
      "status": "todo",
      "color": ""
     }
