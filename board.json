@@ -1,5 +1,5 @@
 {
- "updated": 1798473159367,
+ "updated": 1798473385900,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -17,7 +17,13 @@
    "id": "nmxiqiu2v",
    "title": "Enemies & elites",
    "color": "grey",
-   "tasks": []
+   "tasks": [
+    {
+     "text": "burstlien needs lines showing where the burst will be",
+     "status": "todo",
+     "color": ""
+    }
+   ]
   },
   {
    "id": "nmxiqiu2z",
