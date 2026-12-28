@@ -1,28 +1,6 @@
 {
- "updated": 1798474403384,
+ "updated": 1798479667120,
  "notes": [
-  {
-   "id": "nmxiqiu2u",
-   "title": "Bugs",
-   "color": "green",
-   "tasks": [
-    {
-     "text": "Elitelien is rotated off abit",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "duellien slashes not showing? maybe cause of freeze",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "change/delete the gravelien parry sound",
-     "status": "todo",
-     "color": ""
-    }
-   ]
-  },
   {
    "id": "nmxiqiu2z",
    "title": "Art & audio",
@@ -140,12 +118,22 @@
    ]
   },
   {
-   "id": "nmxiqiu2v",
-   "title": "Enemies & elites",
-   "color": "grey",
+   "id": "nmxiqiu2u",
+   "title": "Bugs",
+   "color": "green",
    "tasks": [
     {
-     "text": "burstlien needs lines showing where the burst will be",
+     "text": "Elitelien is rotated off abit",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "duellien slashes not showing? maybe cause of freeze",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "change/delete the gravelien parry sound",
      "status": "todo",
      "color": ""
     }
@@ -193,6 +181,18 @@
     },
     {
      "text": "inferno barrel and spread lose to effienct barrel on fire builds",
+     "status": "todo",
+     "color": ""
+    }
+   ]
+  },
+  {
+   "id": "nmxiqiu2v",
+   "title": "Enemies & elites",
+   "color": "grey",
+   "tasks": [
+    {
+     "text": "burstlien needs lines showing where the burst will be",
      "status": "todo",
      "color": ""
     }
