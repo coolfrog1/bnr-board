@@ -1,5 +1,5 @@
 {
- "updated": 1798474105026,
+ "updated": 1798474389949,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -18,18 +18,6 @@
     },
     {
      "text": "change/delete the gravelien parry sound",
-     "status": "todo",
-     "color": ""
-    }
-   ]
-  },
-  {
-   "id": "nmxiqiu2v",
-   "title": "Enemies & elites",
-   "color": "grey",
-   "tasks": [
-    {
-     "text": "burstlien needs lines showing where the burst will be",
      "status": "todo",
      "color": ""
     }
@@ -68,6 +56,38 @@
     {
      "text": "Cardlien sounds: card flick, stick, recall warn, glow chime",
      "status": "done",
+     "color": ""
+    }
+   ]
+  },
+  {
+   "id": "nmy5v98s2991ss",
+   "title": "concepts",
+   "color": "orange",
+   "tasks": [
+    {
+     "text": "a barrel shoots a few bullets with less range in a spread (close range shotgun concept",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Thruster handle/barrel that pushes you back when shooting so it's used as a movement mechanic",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Laser attachment shows where your bullet will hit with a laser that's always on",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Some kind of part that changes bullet speed",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "snwoball item, frozen enemies are slowed after breaking off their ice, stacks add time or %",
+     "status": "todo",
      "color": ""
     }
    ]
@@ -125,32 +145,12 @@
    ]
   },
   {
-   "id": "nmy5v98s2991ss",
-   "title": "concepts",
-   "color": "orange",
+   "id": "nmxiqiu2v",
+   "title": "Enemies & elites",
+   "color": "grey",
    "tasks": [
     {
-     "text": "a barrel shoots a few bullets with less range in a spread (close range shotgun concept",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "Thruster handle/barrel that pushes you back when shooting so it's used as a movement mechanic",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "Laser attachment shows where your bullet will hit with a laser that's always on",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "Some kind of part that changes bullet speed",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "snwoball item, frozen enemies are slowed after breaking off their ice, stacks add time or %",
+     "text": "burstlien needs lines showing where the burst will be",
      "status": "todo",
      "color": ""
     }
