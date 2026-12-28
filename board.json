@@ -1,5 +1,5 @@
 {
- "updated": 1798473385900,
+ "updated": 1798473511956,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -8,6 +8,11 @@
    "tasks": [
     {
      "text": "Elitelien is rotated off abit",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "duellien attacks not showing? maybe cause of freeze",
      "status": "todo",
      "color": ""
     }
