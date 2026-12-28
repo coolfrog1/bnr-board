@@ -1,5 +1,5 @@
 {
- "updated": 1798472976482,
+ "updated": 1798473159367,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -98,6 +98,11 @@
     },
     {
      "text": "add a smart part filterr if a certien amount like X attachments have been show but that Y attachement havent increese its chance of showiung",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "hde pulser vfx option",
      "status": "todo",
      "color": ""
     }
