@@ -1,5 +1,5 @@
 {
- "updated": 1798471253867,
+ "updated": 1798471723843,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -33,7 +33,7 @@
     },
     {
      "text": "fix some parts names clipping the card UI",
-     "status": "todo",
+     "status": "doing",
      "color": ""
     },
     {
