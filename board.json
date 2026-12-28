@@ -1,5 +1,5 @@
 {
- "updated": 1798471862052,
+ "updated": 1798472179282,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -160,6 +160,11 @@
     },
     {
      "text": "Some kind of part that changes bullet speed",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "snwoball item, frozen enemies are slowed after breaking off their ice, stacks add time or %",
      "status": "todo",
      "color": ""
     }
