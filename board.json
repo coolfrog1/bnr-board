@@ -1,5 +1,5 @@
 {
- "updated": 1798394393714,
+ "updated": 1798470789053,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -18,7 +18,7 @@
     },
     {
      "text": "make music stop when on pause/settings",
-     "status": "doing",
+     "status": "done",
      "color": ""
     },
     {
@@ -43,7 +43,7 @@
     },
     {
      "text": "fix bullet trail error on copied Freezer bullets",
-     "status": "todo",
+     "status": "doing",
      "color": ""
     }
    ]
@@ -86,7 +86,7 @@
     },
     {
      "text": "Cardlien sounds: card flick, stick, recall warn, glow chime",
-     "status": "doing",
+     "status": "done",
      "color": ""
     }
    ]
