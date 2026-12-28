@@ -1,5 +1,5 @@
 {
- "updated": 1798473551438,
+ "updated": 1798474105026,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -13,6 +13,11 @@
     },
     {
      "text": "duellien slashes not showing? maybe cause of freeze",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "change/delete the gravelien parry sound",
      "status": "todo",
      "color": ""
     }
