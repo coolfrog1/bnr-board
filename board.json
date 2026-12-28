@@ -1,5 +1,5 @@
 {
- "updated": 1798470789053,
+ "updated": 1798471016027,
  "notes": [
   {
    "id": "nmxiqiu2u",
@@ -43,7 +43,7 @@
     },
     {
      "text": "fix bullet trail error on copied Freezer bullets",
-     "status": "doing",
+     "status": "done",
      "color": ""
     }
    ]
