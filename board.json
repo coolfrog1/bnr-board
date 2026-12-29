@@ -1,5 +1,5 @@
 {
- "updated": 1798561910099,
+ "updated": 1798561917429,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -209,6 +209,18 @@
    ]
   },
   {
+   "id": "nmxiqiu2v",
+   "title": "Enemies & elites",
+   "color": "grey",
+   "tasks": [
+    {
+     "text": "burstlien needs lines showing where the burst will be",
+     "status": "done",
+     "color": ""
+    }
+   ]
+  },
+  {
    "id": "nmy4p97n8xep8m",
    "title": "Balance",
    "color": "blue",
@@ -251,18 +263,6 @@
     {
      "text": "inferno barrel and spread lose to effienct barrel on fire builds",
      "status": "todo",
-     "color": ""
-    }
-   ]
-  },
-  {
-   "id": "nmxiqiu2v",
-   "title": "Enemies & elites",
-   "color": "grey",
-   "tasks": [
-    {
-     "text": "burstlien needs lines showing where the burst will be",
-     "status": "done",
      "color": ""
     }
    ]
