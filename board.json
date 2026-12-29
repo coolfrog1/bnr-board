@@ -1,5 +1,5 @@
 {
- "updated": 1798561917429,
+ "updated": 1798562833679,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -7,6 +7,13 @@
    "color": "yellow",
    "recent": true,
    "tasks": [
+    {
+     "text": "Shop Next button is off screen on ultrawide (21:9)",
+     "status": "done",
+     "color": "green",
+     "from": "Bugs",
+     "doneAt": 1798562830091
+    },
     {
      "text": "reactive UI that pops when you hover on it",
      "status": "done",
@@ -203,7 +210,7 @@
     },
     {
      "text": "Shop Next button is off screen on ultrawide (21:9)",
-     "status": "todo",
+     "status": "done",
      "color": ""
     }
    ]
