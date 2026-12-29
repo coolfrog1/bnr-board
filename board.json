@@ -1,5 +1,5 @@
 {
- "updated": 1798563582459,
+ "updated": 1798564473344,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -7,6 +7,13 @@
    "color": "yellow",
    "recent": true,
    "tasks": [
+    {
+     "text": "nuc bomb item vfx",
+     "status": "done",
+     "color": "blue",
+     "from": "Cards & content",
+     "doneAt": 1798564469688
+    },
     {
      "text": "add a smart part filterr if a certien amount like X attachments have been show but that Y attachement havent increese its chance of showiung",
      "status": "done",
@@ -160,7 +167,7 @@
     },
     {
      "text": "nuc bomb item vfx",
-     "status": "todo",
+     "status": "done",
      "color": ""
     },
     {
