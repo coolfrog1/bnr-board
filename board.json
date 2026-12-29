@@ -1,5 +1,5 @@
 {
- "updated": 1798548604600,
+ "updated": 1798548630715,
  "notes": [
   {
    "id": "nmy5v98s2991ss",
@@ -108,7 +108,7 @@
      "color": ""
     },
     {
-     "text": "Add vsynch toggle option",
+     "text": "Add V SYNC toggle option",
      "status": "doing",
      "color": ""
     },
