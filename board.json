@@ -1,5 +1,5 @@
 {
- "updated": 1798547818048,
+ "updated": 1798547924727,
  "notes": [
   {
    "id": "nmy5v98s2991ss",
@@ -71,6 +71,28 @@
    ]
   },
   {
+   "id": "nmxiqiu2u",
+   "title": "Bugs",
+   "color": "green",
+   "tasks": [
+    {
+     "text": "Elitelien is rotated off abit",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "duellien slashes not showing? maybe cause of freeze",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "change/delete the gravelien parry sound",
+     "status": "todo",
+     "color": ""
+    }
+   ]
+  },
+  {
    "id": "nmxiqiu2x",
    "title": "Cards & content",
    "color": "blue",
@@ -112,28 +134,6 @@
     },
     {
      "text": "hide pulser vfx option",
-     "status": "todo",
-     "color": ""
-    }
-   ]
-  },
-  {
-   "id": "nmxiqiu2u",
-   "title": "Bugs",
-   "color": "green",
-   "tasks": [
-    {
-     "text": "Elitelien is rotated off abit",
-     "status": "done",
-     "color": ""
-    },
-    {
-     "text": "duellien slashes not showing? maybe cause of freeze",
-     "status": "done",
-     "color": ""
-    },
-    {
-     "text": "change/delete the gravelien parry sound",
      "status": "todo",
      "color": ""
     }
