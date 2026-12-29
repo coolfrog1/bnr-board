@@ -1,6 +1,56 @@
 {
- "updated": 1798549319891,
+ "updated": 1798549611798,
  "notes": [
+  {
+   "id": "nmy8pzzo14xliy",
+   "title": "Recently done",
+   "color": "yellow",
+   "recent": true,
+   "tasks": [
+    {
+     "text": "hide pulser vfx option",
+     "status": "done",
+     "color": "blue",
+     "from": "Cards & content",
+     "doneAt": 1798548898686
+    },
+    {
+     "text": "Add V SYNC toggle option",
+     "status": "done",
+     "color": "blue",
+     "from": "Cards & content",
+     "doneAt": 1798548898686
+    },
+    {
+     "text": "burstlien needs lines showing where the burst will be",
+     "status": "done",
+     "color": "grey",
+     "from": "Enemies & elites",
+     "doneAt": 1798548373594
+    },
+    {
+     "text": "Elitelien is rotated off abit",
+     "status": "done",
+     "color": "green",
+     "from": "Bugs",
+     "doneAt": 1798547814150
+    },
+    {
+     "text": "duellien slashes not showing? maybe cause of freeze",
+     "status": "done",
+     "color": "green",
+     "from": "Bugs",
+     "doneAt": 1798547513794
+    },
+    {
+     "text": "Cardlien sounds: card flick, stick, recall warn, glow chime",
+     "status": "done",
+     "color": "purple",
+     "from": "Art & audio",
+     "doneAt": 1798458051180
+    }
+   ]
+  },
   {
    "id": "nmy5v98s2991ss",
    "title": "concepts",
