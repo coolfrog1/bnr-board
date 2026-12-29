@@ -1,5 +1,5 @@
 {
- "updated": 1798558327083,
+ "updated": 1798561910099,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -66,38 +66,6 @@
    ]
   },
   {
-   "id": "nmy5v98s2991ss",
-   "title": "concepts",
-   "color": "orange",
-   "tasks": [
-    {
-     "text": "a barrel shoots a few bullets with less range in a spread (close range shotgun concept",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "Thruster handle/barrel that pushes you back when shooting so it's used as a movement mechanic",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "Laser attachment shows where your bullet will hit with a laser that's always on",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "Some kind of part that changes bullet speed",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "snwoball item, frozen enemies are slowed after breaking off their ice, stacks add time or %",
-     "status": "todo",
-     "color": ""
-    }
-   ]
-  },
-  {
    "id": "nmxiqiu2z",
    "title": "Art & audio",
    "color": "purple",
@@ -135,27 +103,32 @@
    ]
   },
   {
-   "id": "nmxiqiu2u",
-   "title": "Bugs",
-   "color": "green",
+   "id": "nmy5v98s2991ss",
+   "title": "concepts",
+   "color": "orange",
    "tasks": [
     {
-     "text": "Elitelien is rotated off abit",
-     "status": "done",
-     "color": ""
-    },
-    {
-     "text": "duellien slashes not showing? maybe cause of freeze",
-     "status": "done",
-     "color": ""
-    },
-    {
-     "text": "change/delete the gravelien parry sound",
+     "text": "a barrel shoots a few bullets with less range in a spread (close range shotgun concept",
      "status": "todo",
      "color": ""
     },
     {
-     "text": "Shop Next button is off screen on ultrawide (21:9)",
+     "text": "Thruster handle/barrel that pushes you back when shooting so it's used as a movement mechanic",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Laser attachment shows where your bullet will hit with a laser that's always on",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Some kind of part that changes bullet speed",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "snwoball item, frozen enemies are slowed after breaking off their ice, stacks add time or %",
      "status": "todo",
      "color": ""
     }
@@ -204,6 +177,33 @@
     {
      "text": "hide pulser vfx option",
      "status": "done",
+     "color": ""
+    }
+   ]
+  },
+  {
+   "id": "nmxiqiu2u",
+   "title": "Bugs",
+   "color": "green",
+   "tasks": [
+    {
+     "text": "Elitelien is rotated off abit",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "duellien slashes not showing? maybe cause of freeze",
+     "status": "done",
+     "color": ""
+    },
+    {
+     "text": "change/delete the gravelien parry sound",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Shop Next button is off screen on ultrawide (21:9)",
+     "status": "todo",
      "color": ""
     }
    ]
