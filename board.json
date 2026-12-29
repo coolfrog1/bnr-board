@@ -1,5 +1,5 @@
 {
- "updated": 1798548228405,
+ "updated": 1798548377565,
  "notes": [
   {
    "id": "nmy5v98s2991ss",
@@ -193,7 +193,7 @@
    "tasks": [
     {
      "text": "burstlien needs lines showing where the burst will be",
-     "status": "doing",
+     "status": "done",
      "color": ""
     }
    ]
