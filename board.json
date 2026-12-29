@@ -1,5 +1,5 @@
 {
- "updated": 1798548377565,
+ "updated": 1798548604600,
  "notes": [
   {
    "id": "nmy5v98s2991ss",
@@ -109,7 +109,7 @@
     },
     {
      "text": "Add vsynch toggle option",
-     "status": "todo",
+     "status": "doing",
      "color": ""
     },
     {
@@ -134,7 +134,7 @@
     },
     {
      "text": "hide pulser vfx option",
-     "status": "todo",
+     "status": "doing",
      "color": ""
     }
    ]
