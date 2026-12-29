@@ -40,6 +40,8 @@ a.note:hover{transform:rotate(0) translateY(-3px);box-shadow:0 14px 26px var(--s
 .tag.doing{background:#fde3d4;color:#8f350a}
 .tag.done{background:#1f7a44;color:#fff}
 .t.isdone p{text-decoration:line-through;text-decoration-color:#c8322b;text-decoration-thickness:2px;color:rgba(30,35,41,.74)}
+.rec p{text-decoration:none!important;color:inherit!important}
+.t .from{margin-top:auto;font:500 14px/1.3 Inter,system-ui,sans-serif;color:rgba(30,35,41,.74)!important}
 .say{max-width:46ch;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0}
 @media(max-width:560px){.wrap{padding:20px 18px 40px}h1{font-size:29px}}
 @media(prefers-reduced-motion:reduce){a.note{transition:none}}
@@ -61,6 +63,7 @@ const rot=s=>{let h=0;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))|0;retu
 const LABEL={doing:"In progress",todo:"Planned",done:"Done"},ORDER={doing:0,todo:1,done:2};
 const sorted=ts=>[...ts].sort((a,b)=>ORDER[a.status]-ORDER[b.status]);
 const count=ts=>["doing","todo","done"].map(s=>[ts.filter(t=>t.status===s).length,LABEL[s].toLowerCase()]).filter(([n])=>n).map(([n,l])=>`${n} ${l}`).join(", ")||"Nothing here yet";
+const from=t=>{const d=new Date(t.doneAt||NaN);return esc(t.from)+(isNaN(d)?"":", "+esc(d.toLocaleDateString(undefined,{day:"numeric",month:"short"})));};
 let board=null,raw="";
 
 function render(){
@@ -70,14 +73,14 @@ function render(){
   if(n){
     document.title=`${n.title} | Blast & Run board`;
     $("#head").innerHTML=`<a class="back" href="#">← Board</a><h1>${esc(n.title)}</h1><span class="meta">${count(n.tasks)}</span>`;
-    $("#main").innerHTML=n.tasks.length?`<ul class="grid">${sorted(n.tasks).map(t=>`<li><div class="note t${t.status==="done"?" isdone":""}" style="--c:${colorOf(t.color||n.color)};--r:${rot(t.text)}deg"><span class="tag ${esc(t.status)}">${LABEL[t.status]}</span><p>${esc(t.text)}</p></div></li>`).join("")}</ul>`:`<p class="say">Nothing here yet.</p>`;
+    $("#main").innerHTML=n.tasks.length?`<ul class="grid">${sorted(n.tasks).map(t=>`<li><div class="note t${t.status==="done"?" isdone":""}${n.recent?" rec":""}" style="--c:${colorOf(t.color||n.color)};--r:${rot(t.text)}deg"><span class="tag ${esc(t.status)}">${LABEL[t.status]}</span><p>${esc(t.text)}</p>${n.recent?`<p class="from">${from(t)}</p>`:""}</div></li>`).join("")}</ul>`:`<p class="say">Nothing here yet.</p>`;
     return;
   }
   document.title="Blast & Run board";
   const d=new Date(board.updated);
   $("#head").innerHTML=`<h1>Blast &amp; Run board</h1><span class="meta">${isNaN(d)?"":`Updated ${esc(d.toLocaleDateString(undefined,{day:"numeric",month:"long",year:"numeric"}))}`}</span>`;
   $("#main").innerHTML=board.notes.length?`<ul class="grid">${board.notes.map(n=>{
-    const open=sorted(n.tasks).filter(t=>t.status!=="done"),show=open.slice(0,4);
+    const open=n.recent?n.tasks:sorted(n.tasks).filter(t=>t.status!=="done"),show=open.slice(0,4);
     return `<li><a class="note" href="#${encodeURIComponent(n.id)}" style="--c:${colorOf(n.color)};--r:${rot(n.id)}deg"><h2>${esc(n.title)}</h2><span class="ct">${count(n.tasks)}</span><ul>${show.map(t=>`<li class="${t.status==="doing"?"dg":""}">${esc(t.text)}</li>`).join("")}</ul>${open.length>show.length?`<span class="more">+${open.length-show.length} more</span>`:""}</a></li>`;
   }).join("")}</ul>`:`<p class="say">Nothing is public on the board right now.</p>`;
 }
