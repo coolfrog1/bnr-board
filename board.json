@@ -1,5 +1,5 @@
 {
- "updated": 1798548678768,
+ "updated": 1798548684230,
  "notes": [
   {
    "id": "nmy5v98s2991ss",
@@ -134,7 +134,7 @@
     },
     {
      "text": "hide pulser vfx option",
-     "status": "doing",
+     "status": "done",
      "color": ""
     }
    ]
