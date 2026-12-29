@@ -1,5 +1,5 @@
 {
- "updated": 1798549611798,
+ "updated": 1798549874385,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -7,6 +7,20 @@
    "color": "yellow",
    "recent": true,
    "tasks": [
+    {
+     "text": "reactive UI that pops when you hover on it",
+     "status": "done",
+     "color": "blue",
+     "from": "Cards & content",
+     "doneAt": 1798549870991
+    },
+    {
+     "text": "make it so you click on the card/upgrade insted of on the buy button",
+     "status": "done",
+     "color": "blue",
+     "from": "Cards & content",
+     "doneAt": 1798549870991
+    },
     {
      "text": "hide pulser vfx option",
      "status": "done",
@@ -169,12 +183,12 @@
     },
     {
      "text": "make it so you click on the card/upgrade insted of on the buy button",
-     "status": "doing",
+     "status": "done",
      "color": ""
     },
     {
      "text": "reactive UI that pops when you hover on it",
-     "status": "doing",
+     "status": "done",
      "color": ""
     },
     {
