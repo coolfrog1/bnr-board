@@ -1,5 +1,5 @@
 {
- "updated": 1798549874385,
+ "updated": 1798558327083,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -151,6 +151,11 @@
     },
     {
      "text": "change/delete the gravelien parry sound",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "Shop Next button is off screen on ultrawide (21:9)",
      "status": "todo",
      "color": ""
     }
