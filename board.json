@@ -1,5 +1,5 @@
 {
- "updated": 1798548630715,
+ "updated": 1798548678768,
  "notes": [
   {
    "id": "nmy5v98s2991ss",
@@ -109,7 +109,7 @@
     },
     {
      "text": "Add V SYNC toggle option",
-     "status": "doing",
+     "status": "done",
      "color": ""
     },
     {
