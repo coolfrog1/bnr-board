@@ -1,5 +1,5 @@
 {
- "updated": 1798565243052,
+ "updated": 1798575311925,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -232,6 +232,11 @@
     {
      "text": "Shop Next button is off screen on ultrawide (21:9)",
      "status": "done",
+     "color": ""
+    },
+    {
+     "text": "high fps messes with bullet llifetime or range",
+     "status": "todo",
      "color": ""
     }
    ]
