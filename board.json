@@ -1,5 +1,5 @@
 {
- "updated": 1798640484869,
+ "updated": 1798642030038,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -157,6 +157,11 @@
     },
     {
      "text": "snwoball item, frozen enemies are slowed after breaking off their ice, stacks add time or %",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "a core that u need to charge up to shoot",
      "status": "todo",
      "color": ""
     }
