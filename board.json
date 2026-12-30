@@ -1,5 +1,5 @@
 {
- "updated": 1798575311925,
+ "updated": 1798640484869,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -236,6 +236,11 @@
     },
     {
      "text": "high fps messes with bullet llifetime or range",
+     "status": "todo",
+     "color": ""
+    },
+    {
+     "text": "you can cheese gravelien by just running away",
      "status": "todo",
      "color": ""
     }
