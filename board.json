@@ -1,5 +1,5 @@
 {
- "updated": 1798642030038,
+ "updated": 1798643585946,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -7,6 +7,20 @@
    "color": "yellow",
    "recent": true,
    "tasks": [
+    {
+     "text": "nerf tryhard card",
+     "status": "done",
+     "color": "blue",
+     "from": "Balance",
+     "doneAt": 1798643582191
+    },
+    {
+     "text": "Nerf tryhard",
+     "status": "done",
+     "color": "blue",
+     "from": "Balance",
+     "doneAt": 1798643582191
+    },
     {
      "text": "a win screen page that you can open that shows every single stat, items,cards",
      "status": "done",
@@ -76,20 +90,6 @@
      "color": "green",
      "from": "Bugs",
      "doneAt": 1798547814150
-    },
-    {
-     "text": "duellien slashes not showing? maybe cause of freeze",
-     "status": "done",
-     "color": "green",
-     "from": "Bugs",
-     "doneAt": 1798547513794
-    },
-    {
-     "text": "Cardlien sounds: card flick, stick, recall warn, glow chime",
-     "status": "done",
-     "color": "purple",
-     "from": "Art & audio",
-     "doneAt": 1798458051180
     }
    ]
   },
@@ -270,17 +270,7 @@
    "tasks": [
     {
      "text": "Nerf tryhard",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "nerf charge",
-     "status": "todo",
-     "color": ""
-    },
-    {
-     "text": "nerf zapper",
-     "status": "todo",
+     "status": "done",
      "color": ""
     },
     {
@@ -295,7 +285,7 @@
     },
     {
      "text": "nerf tryhard card",
-     "status": "todo",
+     "status": "done",
      "color": ""
     },
     {
