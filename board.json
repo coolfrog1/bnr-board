@@ -1,5 +1,5 @@
 {
- "updated": 1798643585946,
+ "updated": 1798667911674,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -241,7 +241,7 @@
     },
     {
      "text": "high fps messes with bullet llifetime or range",
-     "status": "todo",
+     "status": "doing",
      "color": ""
     },
     {
