@@ -1,5 +1,5 @@
 {
- "updated": 1798668008627,
+ "updated": 1798743414387,
  "notes": [
   {
    "id": "nmy8pzzo14xliy",
@@ -7,6 +7,13 @@
    "color": "yellow",
    "recent": true,
    "tasks": [
+    {
+     "text": "bullsye,rot coil, cold scope, turtule handle, permafrost needs change/buff",
+     "status": "done",
+     "color": "blue",
+     "from": "Balance",
+     "doneAt": 1798743411174
+    },
     {
      "text": "high fps messes with bullet llifetime or range",
      "status": "done",
@@ -83,13 +90,6 @@
      "color": "blue",
      "from": "Cards & content",
      "doneAt": 1798548898686
-    },
-    {
-     "text": "burstlien needs lines showing where the burst will be",
-     "status": "done",
-     "color": "grey",
-     "from": "Enemies & elites",
-     "doneAt": 1798548373594
     }
    ]
   },
@@ -275,7 +275,7 @@
     },
     {
      "text": "bullsye,rot coil, cold scope, turtule handle, permafrost needs change/buff",
-     "status": "todo",
+     "status": "done",
      "color": ""
     },
     {
